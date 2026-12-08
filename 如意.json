@@ -32,7 +32,7 @@
     },
     {
       "key": "py_TMDB",
-      "name": "[片单] TMDB",
+      "name": "[片单] TMDB┃全球",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/4k/TMDB.py",
       "searchable": 1,
@@ -41,7 +41,7 @@
     },
     {
       "key": "py_全球追更",
-      "name": "[片单] 全球追更",
+      "name": "[片单] 全球追更┃全球",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/4k/全球追更.py",
       "searchable": 1,
@@ -50,7 +50,7 @@
     },
     {
       "key": "py_全球追更(第二版)",
-      "name": "[片单] 全球追更┃可播放",
+      "name": "[片单] 全球追更┃可播",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/4k/全球追更(第二版).py",
       "searchable": 1,
@@ -65,7 +65,7 @@
     },
     {
       "key": "gying",
-      "name": "[摸鱼]┃观影4K",
+      "name": "[摸鱼]┃观影┃4K",
       "type": 3,
       "api": "csp_Gying",
       "searchable": 1,
@@ -87,7 +87,7 @@
     },
     {
       "key": "Wogg",
-      "name": "[摸鱼]┃玩偶4K",
+      "name": "[摸鱼]┃玩偶┃4K",
       "type": 3,
       "api": "csp_Wogg",
       "searchable": 1,
@@ -105,7 +105,7 @@
     },
     {
       "key": "xiaozuo",
-      "name": "[摸鱼]┃等风4K",
+      "name": "[摸鱼]┃等风┃4K",
       "type": 3,
       "api": "csp_DengFeng",
       "searchable": 1,
@@ -115,7 +115,7 @@
     },
     {
       "key": "FishHuban",
-      "name": "[摸鱼]┃虎斑4K",
+      "name": "[摸鱼]┃虎斑┃4K",
       "type": 3,
       "api": "csp_FishCloud",
       "searchable": 1,
@@ -131,7 +131,7 @@
     },
     {
       "key": "ShuangXing",
-      "name": "[摸鱼]┃双星4K",
+      "name": "[摸鱼]┃双星┃4K",
       "type": 3,
       "api": "csp_ShuangXing",
       "searchable": 1,
@@ -148,7 +148,7 @@
     },
     {
       "key": "bandeng",
-      "name": "[摸鱼]┃板凳4K",
+      "name": "[摸鱼]┃板凳┃4K",
       "type": 3,
       "api": "csp_BanDeng",
       "searchable": 1,
@@ -158,14 +158,14 @@
     },
     {
       "key": "南枝",
-      "name": "[摸鱼]┃南枝4K",
+      "name": "[摸鱼]┃南枝┃4K",
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AUj9LzI2v0nALIaWIMvrw0mqpqAfYqjLEaEdBg2Kpjpynjba5tcMRsocodhKWXuxaxWXNQhmHVm/5ch0t87+Ck3kUcf8gS3HStDFKx/zWH77"
     },
     {
       "key": "bl",
-      "name": "[摸鱼]┃摆烂4K",
+      "name": "[摸鱼]┃摆烂┃4K",
       "type": 3,
       "api": "csp_App88",
       "searchable": 1,
@@ -175,7 +175,7 @@
     },
     {
       "key": "XieHui",
-      "name": "[摸鱼]┃歇会4K",
+      "name": "[摸鱼]┃歇会┃4K",
       "type": 3,
       "api": "csp_XieHui",
       "searchable": 1,
@@ -185,7 +185,7 @@
     },
     {
       "key": "hy",
-      "name": "[摸鱼]┃棠梨4K",
+      "name": "[摸鱼]┃棠梨┃4K",
       "type": 3,
       "api": "csp_App88",
       "searchable": 1,
@@ -195,7 +195,7 @@
     },
     {
       "key": "KaiFan",
-      "name": "[摸鱼]┃开饭4K",
+      "name": "[摸鱼]┃开饭┃4K",
       "type": 3,
       "api": "csp_KaiFan",
       "searchable": 1,
@@ -235,7 +235,7 @@
     },
     {
       "key": "SuiYuan",
-      "name": "[摸鱼]┃随缘4K",
+      "name": "[摸鱼]┃随缘┃4K",
       "type": 3,
       "api": "csp_SuiYuan",
       "searchable": 1,
@@ -245,7 +245,7 @@
     },
     {
       "key": "FishDuoduo",
-      "name": "[摸鱼]┃多多4K",
+      "name": "[摸鱼]┃多多┃4K",
       "type": 3,
       "api": "csp_FishCloud",
       "searchable": 1,
@@ -259,7 +259,7 @@
     },
     {
       "key": "Fishhuajuan",
-      "name": "[摸鱼]┃花卷4K",
+      "name": "[摸鱼]┃花卷┃4K",
       "type": 3,
       "api": "csp_FishCloud",
       "searchable": 1,
@@ -272,7 +272,7 @@
     },
     {
       "key": "Fishgege",
-      "name": "[摸鱼]┃八零4K",
+      "name": "[摸鱼]┃八零┃4K",
       "type": 3,
       "api": "csp_FishCloud",
       "searchable": 1,
@@ -286,7 +286,7 @@
     },
     {
       "key": "DianYingYunJi",
-      "name": "[摸鱼]┃云集4K",
+      "name": "[摸鱼]┃云集┃4K",
       "type": 3,
       "api": "csp_DianYingYunJi",
       "searchable": 1,
@@ -294,7 +294,7 @@
     },
     {
       "key": "FourK",
-      "name": "[摸鱼]┃望舒4K",
+      "name": "[摸鱼]┃望舒┃4K",
       "type": 3,
       "api": "csp_App88",
       "searchable": 1,
@@ -318,7 +318,7 @@
     },
     {
       "key": "Luck",
-      "name": "[摸鱼]┃青禾4K",
+      "name": "[摸鱼]┃青禾┃4K",
       "type": 3,
       "api": "csp_Luck",
       "searchable": 1,
@@ -328,7 +328,7 @@
     },
     {
       "key": "嗑剧",
-      "name": "[摸鱼]┃嗑剧4K",
+      "name": "[摸鱼]┃嗑剧┃4K",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -338,7 +338,7 @@
     },
     {
       "key": "AppZy_wanqing",
-      "name": "[摸鱼]┃晚晴4K",
+      "name": "[摸鱼]┃晚晴┃4K",
       "type": 3,
       "api": "csp_AppZy",
       "searchable": 1,
@@ -362,7 +362,7 @@
     },
     {
       "key": "热播影视",
-      "name": "[摸鱼]┃热播",
+      "name": "[摸鱼]┃热播┃APP",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -374,7 +374,7 @@
     },
     {
       "key": "SanJiaoZhou",
-      "name": "[摸鱼]┃云归",
+      "name": "[摸鱼]┃云归┃APP",
       "type": 3,
       "api": "csp_App88",
       "searchable": 1,
@@ -384,7 +384,7 @@
     },
     {
       "key": "云岫",
-      "name": "[摸鱼]┃云岫",
+      "name": "[摸鱼]┃云岫┃APP",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -394,7 +394,7 @@
     },
     {
       "key": "拼图",
-      "name": "[摸鱼]┃拼图",
+      "name": "[摸鱼]┃拼图┃APP",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -405,7 +405,7 @@
     },
     {
       "key": "zhiqiu",
-      "name": "[摸鱼]┃听风",
+      "name": "[摸鱼]┃听风┃APP",
       "type": 3,
       "api": "csp_zhiqiu",
       "searchable": 1,
@@ -413,7 +413,7 @@
     },
     {
       "key": "Guazi",
-      "name": "[摸鱼]┃瓜子",
+      "name": "[摸鱼]┃瓜子┃APP",
       "type": 3,
       "api": "csp_Guazi",
       "searchable": 1,
@@ -423,7 +423,7 @@
     },
     {
       "key": "Duboku",
-      "name": "[摸鱼]┃独播",
+      "name": "[摸鱼]┃独播┃APP",
       "type": 3,
       "api": "csp_Duboku",
       "searchable": 1,
@@ -433,7 +433,7 @@
     },
     {
       "key": "哔哩合集",
-      "name": "[Easy] 哔哩",
+      "name": "[Easy] 哔哩┃合集",
       "type": 3,
       "api": "csp_Bili",
       "jar": "https://ghfast.top/https://github.com/LHXIUE/Ruyi/blob/main/easy.jar;md5;90a3eb5b2e875c56b43ffa30ecd7ede1",
@@ -535,53 +535,8 @@
       "filterable": 1
     },
     {
-      "key": "py_八戒",
-      "name": "[高清] 八戒",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E5%85%AB%E6%88%92.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_剧圈",
-      "name": "[高清] 剧圈",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E5%89%A7%E5%9C%88.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_追影",
-      "name": "[高清] 追影",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E8%BF%BD%E5%BD%B1.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_速搜",
-      "name": "[高清] 速搜",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E9%80%9F%E6%90%9C.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_帧不戳4K",
-      "name": "[高清] 帧不戳",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E5%B8%A7%E4%B8%8D%E6%88%B34K.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "py_全看网",
-      "name": "[高清] 全看网",
+      "name": "[高清] 全看网┃Py",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/高码率/全看网.py",
       "searchable": 1,
@@ -589,107 +544,8 @@
       "filterable": 1
     },
     {
-      "key": "py_搜剧AI",
-      "name": "[高清] 搜剧AI",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E6%90%9C%E5%89%A7AI.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "py_T3猎手",
-      "name": "[高清] T3猎手",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/T3%E7%8C%8E%E6%89%8B.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_Hqvod",
-      "name": "[高清] Hqvod",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/Hqvod.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_兄弟影视",
-      "name": "[高清] 兄弟影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E5%85%84%E5%BC%9F%E5%BD%B1%E8%A7%86.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_多多影视",
-      "name": "[高清] 多多影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E5%A4%9A%E5%A4%9A%E5%BD%B1%E8%A7%86.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_多多追剧",
-      "name": "[高清] 多多追剧",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E5%A4%9A%E5%A4%9A%E8%BF%BD%E5%89%A7.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_枝枝影视",
-      "name": "[高清] 枝枝影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E6%9E%9D%E6%9E%9D%E5%BD%B1%E8%A7%86.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_橘汁视频",
-      "name": "[高清] 橘汁视频",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E6%A9%98%E6%B1%81%E8%A7%86%E9%A2%91.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_毒舌影视",
-      "name": "[高清] 毒舌影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E6%AF%92%E8%88%8C%E5%BD%B1%E8%A7%86.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_追剧达人",
-      "name": "[高清] 追剧达人",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E8%BF%BD%E5%89%A7%E8%BE%BE%E4%BA%BA.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_青空次元",
-      "name": "[高清] 青空次元",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E9%9D%92%E7%A9%BA%E6%AC%A1%E5%85%83.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "py_热播APP",
-      "name": "[高清] 热播APP",
+      "name": "[高清] 热播APP┃Py",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E7%83%AD%E6%92%ADAPP.py",
       "searchable": 1,
@@ -697,64 +553,10 @@
       "filterable": 1
     },
     {
-      "key": "py_金牌APP",
-      "name": "[高清] 金牌APP",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E9%87%91%E7%89%8CAPP.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_ZIP0影视",
-      "name": "[高清] ZIP0影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/ZIP0%E5%BD%B1%E8%A7%86.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_1234影视",
-      "name": "[高清] 1234影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/1234%E5%BD%B1%E8%A7%86.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "py_爱电影_小龙虾",
-      "name": "[自写] 爱电影",
+      "name": "[自写] 爱电影┃Py",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E8%87%AA%E5%86%99/%E7%88%B1%E7%94%B5%E5%BD%B1%20%E5%B0%8F%E9%BE%99%E8%99%BE.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_看看鸭_智谱",
-      "name": "[自写] 看看鸭",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/refs/heads/main/py/自写/看看鸭 智谱.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_橘子影视_搭子",
-      "name": "[自写] 橘子影视",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E8%87%AA%E5%86%99/%E6%A9%98%E5%AD%90%E5%BD%B1%E8%A7%86%20%E6%90%AD%E5%AD%90.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_毒舌影院_搭子",
-      "name": "[自写] 毒舌影院",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E8%87%AA%E5%86%99/%E6%AF%92%E8%88%8C%E5%BD%B1%E9%99%A2%20%E6%90%AD%E5%AD%90.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
