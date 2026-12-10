@@ -303,20 +303,6 @@
       "ext": "AV3cDzESDsTIWJ1e0GZQUmOQKfNDMpFhWqSa4cvJKZlVZDKPOBzRbNq+YsDIeVJfxJIlcvy9/9MMJLQR9Yn4P+ABIUU4LXEL+WXhRFcPEDBpGlxkMDqSvKpFJvmPoKC/IA=="
     },
     {
-      "key": "疏影",
-      "name": "[摸鱼]┃疏影4K┃登录",
-      "api": "csp_AppUn",
-      "type": 3,
-      "ext": "AcWh+ygRkvJAOf11TNsY/RqlWx9GJlpo3j4tzpUl+u3fVki/utnqUPm2SGUaMOiuwO9ab8dc4NOr/Kone+3t4Pvvqo19sUMAcLVWyXq8gKIr"
-    },
-    {
-      "key": "沐辞",
-      "name": "[摸鱼]┃沐辞4K┃登录",
-      "api": "csp_AppUn",
-      "type": 3,
-      "ext": "AYdXH70UMM8plqsXPmZuN9zEJQV/2vpn2nM5OAeVwvV966SO86n0qc/65IvyNOY7I8FscuN2i4tnXSoa2eVVhCbvIzsK+OAWQcMwpKHy1zZg"
-    },
-    {
       "key": "Luck",
       "name": "[摸鱼]┃青禾┃4K",
       "type": 3,
@@ -345,6 +331,20 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "ARO+hB5vdFdHClVkrLOIgsdq6Ox6dBaesfwPqkaGkkI/kFSRmoG2vqoBgQJ4rQUfq9S/OqwEWkP8qRb4VM8DrYnl2UGeGnTvJjwdn+dbV8Nh"
+    },
+        {
+      "key": "疏影",
+      "name": "[摸鱼]┃疏影4K┃登录",
+      "api": "csp_AppUn",
+      "type": 3,
+      "ext": "AcWh+ygRkvJAOf11TNsY/RqlWx9GJlpo3j4tzpUl+u3fVki/utnqUPm2SGUaMOiuwO9ab8dc4NOr/Kone+3t4Pvvqo19sUMAcLVWyXq8gKIr"
+    },
+    {
+      "key": "沐辞",
+      "name": "[摸鱼]┃沐辞4K┃登录",
+      "api": "csp_AppUn",
+      "type": 3,
+      "ext": "AYdXH70UMM8plqsXPmZuN9zEJQV/2vpn2nM5OAeVwvV966SO86n0qc/65IvyNOY7I8FscuN2i4tnXSoa2eVVhCbvIzsK+OAWQcMwpKHy1zZg"
     },
     {
       "key": "观澜",
@@ -560,79 +560,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "name": "[嗷呜] 韩剧",
-      "key": "Hxq",
-      "type": 3,
-      "api": "csp_HxqAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "py_正版红果短剧",
-      "name": "[短剧] 正版红果短剧",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/refs/heads/main/py/短剧/正版红果短剧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_绿豆短剧",
-      "name": "[🔞] 绿豆短剧",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/%E7%BB%BF%E8%B1%86%E7%9F%AD%E5%89%A7.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_香蕉短剧翻",
-      "name": "[🔞] 香蕉短剧翻",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/🔞/香蕉短剧翻.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_AI短剧AV翻",
-      "name": "[🔞] AI短剧AV翻",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/🔞/AI短剧AV翻.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_黄豆短剧",
-      "name": "[🔞] 黄豆短剧翻",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/%E9%BB%84%E8%B1%86%E7%9F%AD%E5%89%A7.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_野果短剧翻",
-      "name": "[🔞] 野果短剧翻",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/%E9%87%8E%E6%9E%9C%E7%9F%AD%E5%89%A7%E7%BF%BB.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "py_51短剧翻",
-      "name": "[🔞] 51短剧翻",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/51%E7%9F%AD%E5%89%A7%E7%BF%BB.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+    },    
     {
       "name": "[嗷呜]┃短剧┃推荐",
       "key": "Hgdh",
@@ -848,6 +776,51 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "Dubk"
+    },
+    {
+      "key": "py_香蕉短剧翻",
+      "name": "[🔞] 香蕉短剧┃魔法",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/🔞/香蕉短剧翻.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_AI短剧AV翻",
+      "name": "[🔞] AI短剧AV┃魔法",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/🔞/AI短剧AV翻.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_黄豆短剧",
+      "name": "[🔞] 黄豆短剧┃魔法",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/%E9%BB%84%E8%B1%86%E7%9F%AD%E5%89%A7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_野果短剧翻",
+      "name": "[🔞] 野果短剧┃魔法",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/%E9%87%8E%E6%9E%9C%E7%9F%AD%E5%89%A7%E7%BF%BB.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_51短剧翻",
+      "name": "[🔞] 51短剧┃魔法",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/51%E7%9F%AD%E5%89%A7%E7%BF%BB.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "parses": [],
