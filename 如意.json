@@ -95,16 +95,6 @@
       }
     },
     {
-      "key": "xiaozuo",
-      "name": "[摸鱼]┃等风┃4K",
-      "type": 3,
-      "api": "csp_DengFeng",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "ARRavWPOi7W2Usqhe54R+NW2sQ6CCBOYajU9bIz/WVyF75mrlP6UsAbts+o//eKOpDWbngYFUGIJGTa56hr3Hk0="
-    },
-    {
       "key": "FishHuban",
       "name": "[摸鱼]┃虎斑┃4K",
       "type": 3,
@@ -138,32 +128,6 @@
       }
     },
     {
-      "key": "huisong",
-      "name": "[摸鱼]┃灰松┃4K",
-      "type": 3,
-      "api": "csp_HuiSong",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "bandeng",
-      "name": "[摸鱼]┃板凳┃4K",
-      "type": 3,
-      "api": "csp_BanDeng",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "ASH3HkV5cxNhNR9+uQe0sWYxUWHzEywHT3rcYOx+wsK4Jx+sBd0qMO9kFic1Rc1osAMsAsTlMgabd1Ky2kmzQ/Y="
-    },
-    {
-      "key": "南枝",
-      "name": "[摸鱼]┃南枝┃4K",
-      "api": "csp_AppUn",
-      "type": 3,
-      "ext": "AUj9LzI2v0nALIaWIMvrw0mqpqAfYqjLEaEdBg2Kpjpynjba5tcMRsocodhKWXuxaxWXNQhmHVm/5ch0t87+Ck3kUcf8gS3HStDFKx/zWH77"
-    },
-    {
       "key": "bl",
       "name": "[摸鱼]┃摆烂┃4K",
       "type": 3,
@@ -172,70 +136,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AUOyHczQGonJ7u/J/cvTCvsBAi753PRmFiI1cXlwtuB98gse5gpTrl8S5rVYHbc2HLrl2b96Sbj04stmBrgYp2OjQl88wEnxryLqTgVxayX9stW6PWJGFAueGwszvL5raw=="
-    },
-    {
-      "key": "jz",
-      "name": "[摸鱼]┃煮雪┃4K",
-      "type": 3,
-      "api": "csp_App88",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AdyiHfVZW5vz2z3fgTpQqZQxKLABbV63fZpTNnaOMLQ8PGMQLPhZLCroEVPN/6q0QSumdSQDTSQdm2LZvSvynFk="
-    },
-    {
-      "key": "SeedHub",
-      "name": "[摸鱼]┃Seed┃4K",
-      "type": 3,
-      "api": "csp_SeedHub",
-      "searchable": 1,
-      "ext": {
-        "site": [
-          "https://seedog.cc",
-          "https://seeduck.cc",
-          "https://hubdog.cc"
-        ]
-      }
-    },
-    {
-      "key": "XieHui",
-      "name": "[摸鱼]┃歇会┃4K",
-      "type": 3,
-      "api": "csp_XieHui",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AWevGJ+A/nEjquOh7v58lbo8oaOgHdJkEu7/lzGApb2ngqWSO16XNPqrmqkozIxiLHvjDaaxs61fWZUIYBZBGgQ="
-    },
-    {
-      "key": "hy",
-      "name": "[摸鱼]┃棠梨┃4K",
-      "type": 3,
-      "api": "csp_App88",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "Ae8DpdkJGH5s9XIrvlLd8DvpiYdkSSaoIDmmvofda4Gpr9yX8k0a4w1wNmnu4CZ4Nnh03XkYIwooJ+psbf6P8ZY="
-    },
-    {
-      "key": "KaiFan",
-      "name": "[摸鱼]┃开饭┃4K",
-      "type": 3,
-      "api": "csp_KaiFan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AfLGR2SW/7tjQA3K8Qgg5u7AG1NNWsCVAVxfMv/V44kP5aqzon5weT9IvX2w2KtBeMpAxc+Y0yRLN0eXf6oiuLw="
-    },
-    {
-      "key": "shangtou",
-      "name": "[摸鱼]┃上头┃4K",
-      "type": 3,
-      "api": "csp_ShangTou",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "Ab723PUSGcnjpXT6567J5El7ZP+7lqBKJnQzkeqdAaVU29VedG35Y36vvAZWXOyL7tUL38RB0IWmvwZj4wWtuwyEOmAg2Nbpi1z46QBiBTmY"
     },
     {
       "key": "FishDuoduo",
@@ -287,26 +187,6 @@
       "changeable": 1
     },
     {
-      "key": "嗑剧",
-      "name": "[摸鱼]┃嗑剧┃4K",
-      "type": 3,
-      "api": "csp_NiuLai",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "ext": "Ab6RU4ow2BTC3y169gXHkoGyOzagKI89ksf5hxcm0/J5a7/pusSapfK8Oy6MtmlqAq8DsECmgbQ377MzwhHsU61D51ptVLqXXNu87y1TOl17"
-    },
-    {
-      "key": "AppZy_wanqing",
-      "name": "[摸鱼]┃晚晴┃4K",
-      "type": 3,
-      "api": "csp_AppZy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "ARO+hB5vdFdHClVkrLOIgsdq6Ox6dBaesfwPqkaGkkI/kFSRmoG2vqoBgQJ4rQUfq9S/OqwEWkP8qRb4VM8DrYnl2UGeGnTvJjwdn+dbV8Nh"
-    },
-    {
       "key": "热播影视",
       "name": "[摸鱼]┃热播┃APP",
       "type": 3,
@@ -326,44 +206,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "liubai",
-      "name": "[摸鱼]┃留白┃APP",
-      "type": 3,
-      "api": "csp_LiuBai",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "云岫",
-      "name": "[摸鱼]┃云岫┃APP",
-      "type": 3,
-      "api": "csp_NiuLai",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "ext": "Af9dBxsQCjGtIKQ47cJEAnzHtmsGI04C7DCRpNBZk7hshaMWsb76puB4aGapQk4JgYpBV2BKnAQ6GRcUI+/vzYduXc8ItUUvkHR/+LR3Y+NT"
-    },
-    {
-      "key": "拼图",
-      "name": "[摸鱼]┃拼图┃APP",
-      "type": 3,
-      "api": "csp_NiuLai",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "ext": "Ad2ohQzN3yKRQEHDYDkK1JK8CL3Se9zIBI5Q4VBRKeR6pIWjoaXOktd6l4RWPQi46M/xcnQCEN8R1PIqXGBDZPds5tolkQ4pUoWAaOKxXmPk"
-    },
-    {
-      "key": "zhiqiu",
-      "name": "[摸鱼]┃听风┃APP",
-      "type": 3,
-      "api": "csp_zhiqiu",
-      "searchable": 1,
-      "ext": "ATuDzsbtXNA1mpnRWIpcUB8B2+hY3LMP/3Z1xXurADboE8cAKUOjUN6TXimsApauJg/X7yLotzgNXhCsjAn5wuQ="
     },
     {
       "key": "Guazi",
@@ -523,17 +365,6 @@
       "ext": "AppV7Mtq"
     },
     {
-      "name": "[嗷呜]┃琳琅┃APP",
-      "key": "AppV7Llq",
-      "type": 3,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
-      "api": "csp_AppV7Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "AppV7Llq"
-    },
-    {
       "name": "[嗷呜]┃衔石┃APP",
       "key": "AppV7Xsz",
       "type": 3,
@@ -581,16 +412,6 @@
       "type": 3,
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
       "api": "csp_DMlmmAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "name": "[嗷呜]┃新帆┃动漫",
-      "key": "DMxifan",
-      "type": 3,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
-      "api": "csp_DMxifanAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
