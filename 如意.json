@@ -279,28 +279,14 @@
       "filterable": 1
     },
     {
-      "key": "gying",
-      "name": "摸鱼┃观影4K",
+      "key": "AiNewGuanYing",
+      "name": "唐门┃观影4K",
       "type": 3,
-      "api": "csp_Gying",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "api": "csp_AiNewGuanYingGuard",
       "searchable": 1,
-      "quickSearch": 0,
-      "group": "4K",
-      "filterable": 0,
-      "jar": "https://gh.dpik.top/https://github.com/LHXIUE/Ruyi/blob/main/摸鱼.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
-      "ext": {
-        "cookie": "",
-        "site": [
-          "https://www.教父.com",
-          "https://www.星际穿越.com",
-          "https://www.楚门的世界.com",
-          "https://www.泰坦尼克号.com",
-          "https://www.盗梦空间.com",
-          "https://www.肖申克的救赎.com",
-          "https://www.阿甘正传.com",
-          "https://www.黑客帝国.com"
-        ]
-      }
+      "quickSearch": 1,
+      "changeable": 0
     },
     {
       "key": "FishHuban",
@@ -429,17 +415,6 @@
       "name": "摸鱼┃瓜子APP",
       "type": 3,
       "api": "csp_Guazi",
-      "jar": "https://gh.dpik.top/https://github.com/LHXIUE/Ruyi/blob/main/摸鱼.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "Duboku",
-      "name": "摸鱼┃独播APP",
-      "type": 3,
-      "api": "csp_Duboku",
       "jar": "https://gh.dpik.top/https://github.com/LHXIUE/Ruyi/blob/main/摸鱼.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
       "searchable": 1,
       "quickSearch": 1,
