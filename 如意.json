@@ -1,18 +1,16 @@
 {
-  "spider": "https://gh.dpik.top/https://github.com/LHXIUE/Ruyi/blob/main/摸鱼.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
-   "logo": "https://gh.dpik.top/https://github.com/LHXIUE/Ruyi/blob/main/IMG_20241214_174322.png",
+  "spider": "https://gh.dpik.top//https://github.com/LHXIUE/Ruyi/blob/main/a芽.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68",
+   "logo": "https://gh.dpik.top//https://github.com/LHXIUE/Ruyi/blob/main/IMG_20241214_174322.png",
   "sites": [
     {
-      "name": "[片单]┃豆瓣┃嗷呜",
-      "key": "Douban",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
+      "key": "cy_douban_search",
+      "name": "初忆┃豆瓣搜索",
       "type": 3,
-      "api": "csp_DoubanAmns",
-      "indexs": 1,
+      "api": "csp_DoubanSearch",
+      "group": "预告",
       "searchable": 0,
       "quickSearch": 0,
-      "changeable": 1,
-      "ext": "Douban"
+      "filterable": 1
     },
     {
       "key": "Douban",
@@ -34,7 +32,7 @@
       "key": "py_全球追更",
       "name": "[片单] 全球追更┃全球",
       "type": 3,
-      "api": "https://gh.dpik.tophttps://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/4k/全球追更.py",
+      "api": "https://gh.dpik.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/4k/全球追更.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -43,7 +41,7 @@
       "key": "py_全球追更(第二版)",
       "name": "[片单] 全球追更┃可播",
       "type": 3,
-      "api": "https://gh.dpik.tophttps://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/4k/全球追更(第二版).py",
+      "api": "https://gh.dpik.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/4k/全球追更(第二版).py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -231,7 +229,7 @@
       "key": "py_全看网",
       "name": "[高清] 全看网┃Py",
       "type": 3,
-      "api": "https://gh.dpik.tophttps://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/高码率/全看网.py",
+      "api": "https://gh.dpik.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/高码率/全看网.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -240,7 +238,7 @@
       "key": "py_热播APP",
       "name": "[高清] 热播APP┃Py",
       "type": 3,
-      "api": "https://gh.dpik.tophttps://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E7%83%AD%E6%92%ADAPP.py",
+      "api": "https://gh.dpik.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E9%AB%98%E7%A0%81%E7%8E%87/%E7%83%AD%E6%92%ADAPP.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -249,7 +247,7 @@
       "key": "py_爱电影_小龙虾",
       "name": "[自写] 爱电影┃Py",
       "type": 3,
-      "api": "https://gh.dpik.tophttps://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E8%87%AA%E5%86%99/%E7%88%B1%E7%94%B5%E5%BD%B1%20%E5%B0%8F%E9%BE%99%E8%99%BE.py",
+      "api": "https://gh.dpik.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%E8%87%AA%E5%86%99/%E7%88%B1%E7%94%B5%E5%BD%B1%20%E5%B0%8F%E9%BE%99%E8%99%BE.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -453,7 +451,7 @@
       "key": "py_51短剧翻",
       "name": "[🔞] 51短剧┃魔法",
       "type": 3,
-      "api": "https://gh.dpik.tophttps://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/51%E7%9F%AD%E5%89%A7%E7%BF%BB.py",
+      "api": "https://gh.dpik.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/51%E7%9F%AD%E5%89%A7%E7%BF%BB.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -462,7 +460,7 @@
       "key": "py_香蕉短剧翻",
       "name": "[🔞] 香蕉短剧┃魔法",
       "type": 3,
-      "api": "https://gh.dpik.tophttps://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/🔞/香蕉短剧翻.py",
+      "api": "https://gh.dpik.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/🔞/香蕉短剧翻.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -471,7 +469,7 @@
       "key": "py_黄豆短剧",
       "name": "[🔞] 黄豆短剧┃魔法",
       "type": 3,
-      "api": "https://gh.dpik.tophttps://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/%E9%BB%84%E8%B1%86%E7%9F%AD%E5%89%A7.py",
+      "api": "https://gh.dpik.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/%E9%BB%84%E8%B1%86%E7%9F%AD%E5%89%A7.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -480,7 +478,7 @@
       "key": "py_野果短剧翻",
       "name": "[🔞] 野果短剧┃魔法",
       "type": 3,
-      "api": "https://gh.dpik.tophttps://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/%E9%87%8E%E6%9E%9C%E7%9F%AD%E5%89%A7%E7%BF%BB.py",
+      "api": "https://gh.dpik.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/%F0%9F%94%9E/%E9%87%8E%E6%9E%9C%E7%9F%AD%E5%89%A7%E7%BF%BB.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -489,7 +487,7 @@
       "key": "py_AI短剧AV翻",
       "name": "[🔞] AI短剧AV┃魔法",
       "type": 3,
-      "api": "https://gh.dpik.tophttps://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/🔞/AI短剧AV翻.py",
+      "api": "https://gh.dpik.top/https://raw.githubusercontent.com/LHXIUE/Ruyi/main/py/🔞/AI短剧AV翻.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
