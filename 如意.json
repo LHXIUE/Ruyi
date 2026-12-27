@@ -69,6 +69,26 @@
       "filterable": 1
     },
     {
+      "key": "cy_piandi",
+      "name": "初忆┃片帝4K",
+      "type": 3,
+      "api": "csp_Piandi",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_yidong4k",
+      "name": "初忆┃移动4K",
+      "type": 3,
+      "api": "csp_Yidong4K",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cy_tiantang",
       "name": "初忆┃天堂4K",
       "type": 3,
@@ -109,6 +129,16 @@
       "filterable": 1
     },
     {
+      "key": "cy_pomo4k",
+      "name": "初忆┃Pomo4K",
+      "type": 3,
+      "api": "csp_Pomo4K",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cy_muou4k",
       "name": "初忆┃木偶4K",
       "type": 3,
@@ -123,6 +153,16 @@
       "name": "初忆┃玩偶4k",
       "type": 3,
       "api": "csp_WanOuPan",
+      "group": "网盘",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_kypan",
+      "name": "初忆┃快映4k",
+      "type": 3,
+      "api": "csp_KuaiYingPan",
       "group": "网盘",
       "searchable": 1,
       "quickSearch": 1,
@@ -167,7 +207,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
-    },
+    },    
     {
       "key": "cy_jisuzhuiju",
       "name": "初忆┃极速追剧",
@@ -178,7 +218,27 @@
       "quickSearch": 1,
       "filterable": 1
     },
-     {
+    {
+      "key": "cy_hanjutv",
+      "name": "初忆┃韩剧TV",
+      "type": 3,
+      "api": "csp_HanJuTV",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_dushe",
+      "name": "初忆┃毒舌电影",
+      "type": 3,
+      "api": "csp_DuShe",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cy_hellosht",
       "name": "初忆┃K1影视",
       "type": 3,
@@ -213,6 +273,16 @@
       "name": "初忆┃金牌影视",
       "type": 3,
       "api": "csp_JBD",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_jumi",
+      "name": "初忆┃剧迷APP",
+      "type": 3,
+      "api": "csp_JuMiApp",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -277,6 +347,30 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "Wexconfig",
+      "name": "唐门┃配置中心",
+      "type": 3,
+      "api": "csp_PanConfigGuard",
+      "searchable": 0,
+      "changeable": 0,
+      "indexs": 0,
+      "style": {
+        "type": "list"
+      }
+    },
+    {
+      "key": "MyPan",
+      "name": "唐门┃我的网盘",
+      "type": 3,
+      "api": "csp_MyPanGuard",
+      "searchable": 0,
+      "changeable": 0,
+      "indexs": 0,
+      "style": {
+        "type": "list"
+      }
     },
     {
       "key": "AiNewGuanYing",
